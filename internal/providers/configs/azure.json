@@ -24,6 +24,7 @@
         "high"
       ],
       "default_reasoning_effort": "minimal",
+      "supports_fast": true,
       "supports_attachments": true
     },
     {
@@ -42,6 +43,7 @@
         "high"
       ],
       "default_reasoning_effort": "low",
+      "supports_fast": true,
       "supports_attachments": true
     },
     {
@@ -92,6 +94,7 @@
       "can_reason": true,
       "has_reasoning_efforts": true,
       "default_reasoning_effort": "medium",
+      "supports_fast": true,
       "supports_attachments": true
     },
     {
@@ -110,6 +113,7 @@
         "high"
       ],
       "default_reasoning_effort": "medium",
+      "supports_fast": true,
       "supports_attachments": true
     },
     {
@@ -140,6 +144,7 @@
       "context_window": 1047576,
       "default_max_tokens": 50000,
       "can_reason": false,
+      "supports_fast": true,
       "supports_attachments": true
     },
     {
@@ -152,6 +157,7 @@
       "context_window": 1047576,
       "default_max_tokens": 50000,
       "can_reason": false,
+      "supports_fast": true,
       "supports_attachments": true
     },
     {
@@ -194,6 +200,7 @@
         "high"
       ],
       "default_reasoning_effort": "medium",
+      "supports_fast": true,
       "supports_attachments": false
     },
     {
@@ -206,6 +213,7 @@
       "context_window": 128000,
       "default_max_tokens": 20000,
       "can_reason": false,
+      "supports_fast": true,
       "supports_attachments": true
     },
     {
@@ -219,6 +227,7 @@
       "default_max_tokens": 20000,
       "can_reason": false,
       "reasoning_effort": "",
+      "supports_fast": true,
       "supports_attachments": true
     }
   ]

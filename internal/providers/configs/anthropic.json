@@ -19,6 +19,7 @@
       "can_reason": true,
       "reasoning_levels": ["low", "medium", "high", "xhigh", "max"],
       "default_reasoning_effort": "high",
+      "supports_fast": true,
       "supports_attachments": true,
       "image": { "max_long_edge": 2576 }
     },
@@ -34,6 +35,7 @@
       "can_reason": true,
       "reasoning_levels": ["low", "medium", "high", "xhigh", "max"],
       "default_reasoning_effort": "high",
+      "supports_fast": true,
       "supports_attachments": true,
       "image": { "max_long_edge": 2576 }
     },
@@ -135,6 +137,7 @@
       "can_reason": true,
       "reasoning_levels": ["low", "medium", "high", "xhigh", "max"],
       "default_reasoning_effort": "medium",
+      "supports_fast": true,
       "supports_attachments": true,
       "image": { "max_long_edge": 2576 }
     },
@@ -150,6 +153,7 @@
       "can_reason": true,
       "reasoning_levels": ["low", "medium", "high", "xhigh", "max"],
       "default_reasoning_effort": "high",
+      "supports_fast": true,
       "supports_attachments": true,
       "image": { "max_long_edge": 2576 }
     },
@@ -165,6 +169,7 @@
       "can_reason": true,
       "reasoning_levels": ["low", "medium", "high", "xhigh", "max"],
       "default_reasoning_effort": "high",
+      "supports_fast": true,
       "supports_attachments": true,
       "image": { "max_long_edge": 2576 }
     },
