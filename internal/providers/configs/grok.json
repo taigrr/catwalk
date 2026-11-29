@@ -16,6 +16,7 @@
       "context_window": 500000,
       "default_max_tokens": 50000,
       "can_reason": true,
+      "supports_fast": true,
       "supports_attachments": true
     },
     {
@@ -28,6 +29,7 @@
       "context_window": 500000,
       "default_max_tokens": 50000,
       "can_reason": true,
+      "supports_fast": true,
       "supports_attachments": true
     },
     {
@@ -40,6 +42,7 @@
       "context_window": 500000,
       "default_max_tokens": 50000,
       "can_reason": true,
+      "supports_fast": true,
       "supports_attachments": true
     }
   ]
