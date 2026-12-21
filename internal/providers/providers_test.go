@@ -102,6 +102,8 @@ func TestAnthropicNewModelsImageLongEdgeOverride(t *testing.T) {
 		"claude-fable-5-2":  2576,
 		"claude-mythos-5-2": 2576,
 		"claude-opus-5-5":   2576,
+		"claude-opus-5-6":   2576,
+		"claude-sonnet-5-6": 2576,
 		"claude-mythos-5":   2576,
 		"claude-opus-5":     2576,
 		"claude-opus-4-8":   2576,
@@ -117,9 +119,13 @@ func TestAnthropicNewModelsImageLongEdgeOverride(t *testing.T) {
 			if !ok {
 				continue
 			}
+			delete(want, m.ID)
 			if got := m.ResolveImageLimits(p.Type).MaxLongEdge; got != exp {
 				t.Errorf("%s MaxLongEdge = %d, want %d", m.ID, got, exp)
 			}
 		}
+	}
+	for id := range want {
+		t.Errorf("model %s not found in anthropic catalog", id)
 	}
 }
